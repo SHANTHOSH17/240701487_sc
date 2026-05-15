@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Login Page</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#667eea,#764ba2);
+        }
+
+        .container{
+            width:350px;
+            background:white;
+            padding:40px;
+            border-radius:20px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        .container h1{
+            margin-bottom:25px;
+            color:#333;
+        }
+
+        .input-box{
+            width:100%;
+            padding:14px;
+            margin:12px 0;
+            border:none;
+            outline:none;
+            border-radius:10px;
+            background:#f1f1f1;
+            font-size:16px;
+        }
+
+        .login-btn{
+            width:100%;
+            padding:14px;
+            margin-top:15px;
+            border:none;
+            border-radius:10px;
+            background:#667eea;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        .login-btn:hover{
+            background:#5a67d8;
+            transform:scale(1.03);
+        }
+
+        .extra{
+            margin-top:18px;
+            font-size:14px;
+            color:#555;
+        }
+
+        .extra a{
+            color:#667eea;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome Back</h1>
+
+        <form>
+
+            <input 
+                type="text" 
+                placeholder="Username"
+                class="input-box"
+                required
+            >
+
+            <input 
+                type="password" 
+                placeholder="Password"
+                class="input-box"
+                required
+            >
+
+            <button class="login-btn">
+                Login
+            </button>
+
+        </form>
+
+        <div class="extra">
+            Don't have an account?
+            <a href="#">Sign Up</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
